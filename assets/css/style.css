@@ -1,0 +1,62 @@
+/* Customisations graphiques de Gosen Tabernacle */
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.main-content {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    flex-shrink: 0;
+    margin-top: auto;
+}
+
+.card {
+    border-radius: 12px !important;
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.table-responsive {
+    border: none;
+}
+
+@media print {
+    .navbar,
+    .btn,
+    .no-print,
+    .alert {
+        display: none !important;
+    }
+
+    body {
+        display: block;
+        background: #fff;
+    }
+
+    .card,
+    .table {
+        box-shadow: none !important;
+        border: 0 !important;
+    }
+
+    .table th,
+    .table td {
+        padding: 0.35rem;
+    }
+}

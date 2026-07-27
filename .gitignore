@@ -1,0 +1,4 @@
+/vendor/
+/includes/secret-key.json
+/uploads/avatars/
+.DS_Store

@@ -1,0 +1,18 @@
+{
+  "name": "gosen-tabernacle-functions",
+  "version": "1.0.0",
+  "description": "Firebase Functions for Gosen Tabernacle PHP app",
+  "main": "index.js",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions,hosting"
+  },
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "firebase-admin": "^12.0.0",
+    "firebase-functions": "^6.0.0"
+  }
+}
